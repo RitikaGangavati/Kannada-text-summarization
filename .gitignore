@@ -1,0 +1,12 @@
+# Ignore datasets
+*.csv
+data/
+
+# Ignore models
+*.h5
+
+# Ignore python cache
+__pycache__/
+
+# Ignore environment files
+.env
